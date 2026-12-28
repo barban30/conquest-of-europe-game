@@ -3,7 +3,7 @@
 A turn-based strategy game played on a map of Europe. Pick a country,
 grow its economy, recruit troops, form alliances and conquer your neighbours.
 
-**Play:** https://YOUR-LOGIN.github.io/conquest-of-europe-game/
+**Play:** https://barban30.github.io/conquest-of-europe-game/
 
 ## Game modes
 
