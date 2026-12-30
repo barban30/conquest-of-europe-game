@@ -39,7 +39,7 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 #map #live{pointer-events:none}#live .ship{pointer-events:auto;cursor:pointer}.pir .sl{fill:#12282e}.sk{display:none}.pir .sk{display:block}.rk{display:none}#map.space .rk{display:block}#map.space .sh{display:none}
 #h1{cursor:pointer;touch-action:manipulation}#h3,#ttl{touch-action:manipulation;-webkit-user-select:none;user-select:none}
 #stars{display:none}#map.space #stars{display:block}#map.space #water{fill:#0d0b2b}#map.space #land{fill:#2a2352}#map.space #shade{fill:#000}
-#stage{position:absolute;inset:0;overflow:hidden;pointer-events:none}.st{position:absolute;will-change:transform}#map .st svg{position:static;display:block;height:auto;width:100%;overflow:visible;cursor:default}.st>b{display:block}
+#stage{position:absolute;inset:0;overflow:hidden;pointer-events:none}.fxi{position:absolute;will-change:transform}#map .fxi svg{position:static;display:block;height:auto;width:100%;overflow:visible;cursor:default}.fxi>b{display:block}
 .wing{transform-origin:42px 26px;animation:wing .5s ease-in-out infinite alternate}@keyframes wing{to{transform:scaleY(-.5)}}.rays{transform-origin:70px 70px;animation:spin 9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .snow{width:100%;aspect-ratio:1;border-radius:50%;background:#fff}.ball{width:9px;height:9px;border-radius:50%;background:#12282e;border:1px solid #fff}.puff{width:16px;height:16px;border-radius:50%;background:#fff}.rain{width:2px;height:13px;background:#bfe3ee}.glit{width:8px;height:11px}.spark{width:6px;height:6px;border-radius:50%}
 .say{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:9px;text-align:center;font-weight:800;padding:2px 6px}#stage .hail{background:var(--red);color:#fff;border:4px solid var(--gold);border-radius:14px;padding:14px 16px;text-align:center;font:400 25px/1.15 "Lilita One","Arial Black",sans-serif}
@@ -47,8 +47,8 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 #nota{position:absolute;z-index:4;left:10px;right:66px;bottom:10px;max-width:440px;display:flex;gap:10px;align-items:center;background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:6px 8px 6px 12px;font-weight:700;font-size:14px;line-height:1.25}#nota p{margin:0;flex:1}#nota .b{min-height:44px}
 @media(max-width:430px){#hud h1 span{white-space:normal;font-size:15px;line-height:1.1;max-height:2.3em}}.ship{transform:scale(calc(var(--u)*.85))}.ls{font:400 23px "Lilita One","Arial Black",sans-serif;text-anchor:middle;stroke:#12282e;stroke-width:4;paint-order:stroke}
 #map.shake>svg{animation:shake .1s linear 5}@keyframes shake{25%{transform:translate(4px,-3px)}75%{transform:translate(-4px,3px)}}
-#sky{position:absolute;inset:0;overflow:hidden;pointer-events:none}#sky>b{position:absolute;left:-190px;width:180px;height:66px;opacity:.13;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 66'%3E%3Cpath d='M20 60a18 18 0 0 1 4-36 30 30 0 0 1 56-10 26 26 0 0 1 44 12 18 18 0 0 1 36 34Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat;animation:cloud 75s linear infinite}
-#sky>b:nth-child(1){top:6%}#sky>b:nth-child(2){top:44%;animation-duration:105s;animation-delay:-50s;scale:.7}#sky>b:nth-child(3){top:70%;animation-duration:90s;animation-delay:-25s;scale:.85}@keyframes cloud{to{transform:translateX(calc(100vw + 400px))}}
+#sky{position:absolute;inset:0;overflow:hidden;pointer-events:none}#sky>b{position:absolute;left:-120px;width:104px;height:38px;opacity:.13;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 66'%3E%3Cpath d='M20 60a18 18 0 0 1 4-36 30 30 0 0 1 56-10 26 26 0 0 1 44 12 18 18 0 0 1 36 34Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat;animation:cloud 75s linear infinite}
+#sky>b:nth-child(1){top:6%}#sky>b.magic{top:52%;animation-duration:110s;animation-delay:-55s;opacity:.3;filter:brightness(.72)}@keyframes cloud{to{transform:translateX(calc(100vw + 400px))}}
 #sky i{position:absolute;top:-14px;animation:fall 9s linear infinite}@keyframes fall{to{transform:translate(50px,110vh) rotate(500deg)}}.s3{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.9}.s2{width:10px;height:7px;border-radius:0 80% 0 80%;background:#e2701e;opacity:.85}.s0{width:8px;height:6px;border-radius:80% 0 80% 0;background:#f7b6cb;opacity:.85}
 @media (prefers-reduced-motion:reduce){#sky{display:none}}
 .coin{position:fixed;z-index:9;width:18px;height:18px;border-radius:50%;background:#f4b92f;border:2px solid #12282e;box-shadow:inset 0 0 0 2px #ffdf85;pointer-events:none}.conf{position:fixed;top:0;width:9px;height:14px;pointer-events:none;z-index:9}
@@ -88,7 +88,7 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 <g id="shade" transform="translate(0 4)" fill="#062a33"></g><g id="sea"></g>
 <g id="prov"></g><path id="tint" fill="none" fill-rule="evenodd" pointer-events="none"/><g id="edge"></g><g id="mnt" pointer-events="none"></g><g id="over"></g><g id="tok"></g>
 </svg><svg id="live" viewBox="0 0 1000 790" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g id="ships"></g></svg>
-<div id="sky" aria-hidden="true"><b></b><b></b><b></b><div></div></div><div id="stage" aria-hidden="true"></div><div id="nota" role="status" hidden><p></p><button class="b gold">OK</button></div><div id="zgoda" hidden><b>Pliki cookie</b><p>Ta strona zapisuje pliki cookie, w tym do statystyk odwiedzin (Google Analytics). Bez zgody gra działa tak samo. Decyzję zmienisz w „Zasadach”.</p><div class="row"><button class="b" data-z="nie">Nie zgadzam się</button><button class="b" data-z="tak">Zgadzam się</button></div></div>
+<div id="sky" aria-hidden="true"><b></b><b class="magic"></b><div></div></div><div id="stage" aria-hidden="true"></div><div id="nota" role="status" hidden><p></p><button class="b gold">OK</button></div><div id="zgoda" hidden><b>Pliki cookie</b><p>Ta strona zapisuje pliki cookie, w tym do statystyk odwiedzin (Google Analytics). Bez zgody gra działa tak samo. Decyzję zmienisz w „Zasadach”.</p><div class="row"><button class="b" data-z="nie">Nie zgadzam się</button><button class="b" data-z="tak">Zgadzam się</button></div></div>
 <div id="zoom">
 <button id="zs"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h4l5 4v-13l-5 4Z"/><path class="on" d="M16.500 9q2 3 0 6M19 6.500q4 5.500 0 11"/><path class="off" d="m16.500 9.500 5 5m0-5-5 5"/></svg></button>
 <button id="zi" aria-label="Przybliż"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -100,7 +100,7 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 #panel h2{font-size:24px;display:flex;align-items:center;gap:10px}
 #panel h2 i{width:20px;height:20px;border-radius:5px;flex:none;border:2px solid var(--ink)}
 #panel p{margin:0;max-width:62ch}.mut{color:var(--soft);font-size:15px}
-.st{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;color:var(--soft)}.st b{color:var(--ink);font-size:17px}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:6px 10px;background:#dfeae6;border-radius:10px;padding:9px 12px}.st span{display:grid;align-content:space-between;font-size:13px;line-height:1.2;color:var(--soft)}.st b{color:var(--ink);font-size:20px;line-height:1.25}#panel .rdy{grid-column:1/-1;border-top:1px solid #b9cbc7;padding-top:7px;font-size:14px;line-height:1.3}.rdy b{font-size:15px}
 .row{display:flex;flex-wrap:wrap;gap:8px}
 .b{min-height:46px;padding:6px 14px;border:2px solid var(--ink);border-radius:9px;background:#fff;font-weight:800;line-height:1.2;box-shadow:0 3px 0 var(--ink)}
 .b:active:not(:disabled){transform:translateY(3px);box-shadow:none}
@@ -489,7 +489,7 @@ function panel0(){const E=$('panel');
   const head=`<h2><i style="background:${col(p.o)}"></i>${nm(sel)}</h2><div class="st"><span>Wojsko <b>${p.t}</b></span><span>Dochód <b>${provInc(S,sel)}</b></span><span>Gospodarka <b>${p.e}/${CFG.maxLevel}</b></span>`;
   const mixed=`<div class="st">${UK.filter(k=>k==='i'||p[k]>0).map(k=>`<span>${KIND[k].n} <b>${k==='i'?inf(p):p[k]}</b></span>`).join('')}</div>`;
   if(p.o===me){const c=upCost(S,sel),f=free(S,sel),to=NB[sel].filter(j=>S.p[j].o===me),t=NB[sel].filter(j=>canHit(S,me,S.p[j].o));
-    let h=head+`<span>Gotowe do ruchu <b>${f}</b></span></div>${chips('tab',['w','r','m'],tab,v=>({w:'Wojsko',r:'Rozwój',m:'Przesuń'})[v])}`;
+    let h=head+`<p class="rdy">${f?`Możesz teraz wysłać <b>${f} z ${p.t}</b> oddziałów do ataku lub innego kraju.`:p.t<=CFG.minGarrison?`Nie możesz wysłać wojska: ${CFG.minGarrison} oddziały muszą zostać.`:'Wojsko odpoczywa. Ruszy w następnej turze.'}</p></div>${chips('tab',['w','r','m'],tab,v=>({w:'Wojsko',r:'Rozwój',m:'Przesuń'})[v])}`;
     if(tab==='w')h+=`<div>${UK.map(k=>{const mx=maxBuy(S,sel,k),b=n=>`<button class="b" data-a="rec" data-v="${k}:${n}" ${n<1||mx<n?'disabled':''}>+${n}<small>${unitPrice(S,sel,k,Math.max(1,n))} zł</small></button>`;return`<div class="ur">${ic(UI[k])}<span>${KIND[k].n}: ${k==='i'?inf(p):p[k]}<small>${{i:'tania, dobra w obronie',c:'atak ×2, rusza się 2 razy',a:'−10% premii obrońcy każda'}[k]}</small></span>${b(1)}${b(5)}${`<button class="b" data-a="rec" data-v="${k}:${mx}" ${mx<1?'disabled':''}>Maks.<small>+${mx}</small></button>`}</div>`}).join('')}</div>
       <p class="mut">${t.length?'Cele ataku mają przerywaną obwódkę: dotknij jednego z nich.':'Brak celów ataku w sąsiedztwie.'}</p>`;
     else if(tab==='r')h+=`<div class="row"><button class="b gold grow" data-a="up" ${p.e>=CFG.maxLevel||g<c?'disabled':''}>Rozwiń gospodarkę<small>${p.e>=CFG.maxLevel?'poziom maksymalny':`+${CFG.levelIncome} dochodu za ${c} zł`}</small></button></div>
@@ -613,7 +613,7 @@ ${ex(`Stolicy bez gór broni 10 oddziałów. Premia to ${pc(CFG.def+CFG.home)}, 
 <ul><li><b>Oba kraje są Twoje i sąsiadują</b>, lądem albo szlakiem morskim.</li><li><b>${G} oddziały zostają</b> na miejscu jako garnizon.</li>
 <li><b>Wojsko jest wypoczęte.</b> Piechota i artyleria ruszają się raz na turę. Kawaleria dwa razy.</li></ul>
 ${ex(`Zdobywasz Litwę i zostaje w niej 8 piechoty i 4 kawalerii. Kawalerią możesz od razu zaatakować dalej, a piechota poczeka do następnej tury.`)}
-<p>„Gotowe do ruchu” pokazuje, ile wojska możesz teraz użyć. Gdy ruch jest niemożliwy, gra podaje powód.</p>`)
+<p>Pod nazwą swojego kraju widzisz, ile oddziałów możesz teraz wysłać. Gdy ruch jest niemożliwy, gra podaje powód.</p>`)
 +sec('Budynki',`<p>W każdym kraju może stać jeden budynek. Znajdziesz je w zakładce „Rozwój”.</p>${tb(['Budynek','Koszt','Działanie'],[1,2,3].map(k=>[BUILD[k].n,BUILD[k].c+' zł',BUILD[k].d]))}<p>Nowy budynek zastępuje stary. Po podboju budynek przechodzi do zwycięzcy.</p>${ex('Twierdzę postaw na granicy z silnym sąsiadem, a targ w bezpiecznym kraju w środku państwa.')}`)
 +sec('Regiony',`<p>Gdy masz wszystkie kraje regionu, dostajesz premię co turę.</p>${tb(['Region','Kraje','Premia'],REGION.map(q=>[q.n,q.l.map(i=>R[i].n).join(', '),'+'+q.g]))}`)
 +sec('Karty wydarzeń',`<p>Co ${CFG.eventEvery} tury na początku swojego ruchu losujesz kartę, np. bunt, zarazę, najemników albo kupiecką wyprawę. Wybierasz jedną z dwóch możliwości. Zawsze jest wyjście, które nic nie kosztuje. Państwa AI też losują karty.</p>`)
@@ -706,7 +706,7 @@ function badges(o){const q=S.st[o]||{},n=k=>q[k]||0,win=S.over==='win'&&S.me===o
   return`<p><b>Odznaki: ${L.filter(b=>b[2]).length} z ${L.length}</b></p><div class="bad8">${L.map(b=>`<div class="${b[2]?'got':''}"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M9 2h6l3 10h-6ZM23 2h-6l-3 10h6Z" fill="${b[2]?'#d3202e':'#b9c7c5'}"/><circle cx="16" cy="20" r="10" fill="${b[2]?'#f4b92f':'#dde6e3'}" stroke="${b[2]?'#12282e':'#b9c7c5'}" stroke-width="2"/>${b[2]?'<path d="m11 20 4 4 7-8" fill="none" stroke="#12282e" stroke-width="3"/>':''}</svg><span><b>${b[0]}</b>${b[1]}</span></div>`).join('')}</div>`}
 
 // ===== Easter eggi: tylko zabawa, żaden nie zmienia stanu partii =====
-const EGG=[['Mikołaj','Czasem wystarczy zmienić pogodę zimą.'],['Bociany','Wiosna przychodzi na życzenie.'],['Słońce w okularach','Lato też można przywołać.'],['Czarownica','Jesienny wiatr niesie różne rzeczy.'],['Potwór z Bałtyku','Coś śpi na dnie Bałtyku. Nie lubi pukania.'],['Nessie','Brytyjczycy mówią, że ona istnieje. Pytaj wytrwale.'],['Wulkan','Na Islandii bywa gorąco.'],['UFO','Ktoś interesuje się szwajcarskimi krowami.'],['Piraci','Nie każdy statek jest tym, czym się wydaje.'],['Burza','Chmury nad morzem są łaskotliwe.'],
+const EGG=[['Mikołaj','Czasem wystarczy zmienić pogodę zimą.'],['Bociany','Wiosna przychodzi na życzenie.'],['Słońce w okularach','Lato też można przywołać.'],['Czarownica','Jesienny wiatr niesie różne rzeczy.'],['Potwór z Bałtyku','Coś śpi na dnie Bałtyku. Nie lubi pukania.'],['Nessie','Brytyjczycy mówią, że ona istnieje. Pytaj wytrwale.'],['Wulkan','Na Islandii bywa gorąco.'],['UFO','Ktoś interesuje się szwajcarskimi krowami.'],['Piraci','Nie każdy statek jest tym, czym się wydaje.'],['Burza','Jedna chmura jest ciemniejsza od innych i nie lubi zaczepek nad morzem.'],
   ['Tancerz','Twoja postać ma dryg do tańca.'],['Deszcz monet','Chciwość popłaca. Prawie.'],['Napoleon','Pewien cesarz też grał w podbój Europy.'],['Kopernik','Kto wstrzymał Słońce?'],['Wielki władca','Prawdziwy władca ma przydomek.'],['Święto','Zajrzyj tu w wyjątkowy dzień roku.']],OKEY='conquest-of-europe-odkrycia';
 let found=[];try{found=(JSON.parse(localStorage.getItem(OKEY))||[]).filter(k=>Number.isInteger(k)&&k>=0&&k<EGG.length)}catch(e){}
 function note1(t){$('nota').querySelector('p').textContent=t;$('nota').hidden=false}
@@ -715,7 +715,7 @@ $('nota').querySelector('button').onclick=()=>{$('nota').hidden=true};
 const finds=()=>`<p>W grze ukryto ${EGG.length} niespodzianek. Znaleziono: <b>${found.length}</b>. Nie dają przewagi, są tylko dla zabawy.</p><ul>${EGG.map((q,k)=>found.includes(k)?`<li><b>${q[0]}</b>: odkryte!</li>`:`<li class="mut">Podpowiedź: ${q[1]}</li>`).join('')}</ul>`;
 // scena na wierzchu mapy, w pikselach ekranu
 const stg=$('stage'),WH=()=>[stg.clientWidth,stg.clientHeight],scr=(x,y)=>{const[w,h]=WH();return[(x-V.x)/u+w/2,(y-V.y)/u+h/2]};
-const put=(h,x,y,w)=>{const e=document.createElement('div');e.className='st';e.innerHTML=h;e.style.cssText=`left:${x}px;top:${y}px;width:${w}px`;stg.append(e);return e};
+const put=(h,x,y,w)=>{const e=document.createElement('div');e.className='fxi';e.innerHTML=h;e.style.cssText=`left:${x}px;top:${y}px;width:${w}px`;stg.append(e);return e};
 const run=(e,k,ms,o={})=>e.animate(k,{duration:ms,fill:'both',...o}).finished.then(()=>e.remove(),()=>e.remove());
 const sv=(w,h,x)=>`<svg viewBox="0 0 ${w} ${h}" width="100%">${x}</svg>`,rn=(a,b)=>a+Math.random()*(b-a),INK='stroke="#12282e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"';
 const on1={};const scene=(k,ms,f)=>{if(calm||on1[k]||document.hidden)return;on1[k]=1;setTimeout(()=>{on1[k]=0},ms);f(...WH())};
@@ -772,7 +772,7 @@ function goldRain(){egg(11);snd('coin');if(calm)return;setTimeout(()=>snd('coin'
 const isGreat=n=>/^\S+\s+wielk[ia]\s*$/i.test((n||'').trim()),isNap=n=>/napoleon/i.test(n||''),isKop=n=>/kopernik/i.test(n||'');
 let lastName='';function nameEgg(n){const t=(n||'').trim();if(t===lastName)return;lastName=t;if(isNap(t)){egg(12);snd('horn')}else if(isKop(t)){egg(13);snd('ufo')}else if(isGreat(t)){egg(14);royal(t)}}
 function royal(n){const f=/wielka$/i.test(n.trim());snd('royal');scene('roy',4600,(w,h)=>{const kaz=/^kazimierz/i.test(n);
-  run(put(`<b class="hail"></b>`,(w-56)/2-Math.min(300,w-90)/2,h*.26,Math.min(300,w-90)),[{transform:'scale(0) rotate(-6deg)'},{transform:'scale(1.08)',offset:.1},{transform:'scale(1)',offset:.85},{transform:'scale(0)'}],4400);stg.querySelector('.st:last-child .hail').textContent=kaz?`${n}! Zastał Europę drewnianą, zostawi murowaną.`:`Niech żyje ${n}!`;
+  run(put(`<b class="hail"></b>`,(w-56)/2-Math.min(300,w-90)/2,h*.26,Math.min(300,w-90)),[{transform:'scale(0) rotate(-6deg)'},{transform:'scale(1.08)',offset:.1},{transform:'scale(1)',offset:.85},{transform:'scale(0)'}],4400);stg.querySelector('.fxi:last-child .hail').textContent=kaz?`${n}! Zastał Europę drewnianą, zostawi murowaną.`:`Niech żyje ${n}!`;
   run(put(ART.trumpet,6,h*.62,84),[{transform:'translateX(-120px) rotate(-18deg)'},{transform:'translateX(0) rotate(-22deg)',offset:.12},{transform:'translateX(3px) rotate(-16deg)',offset:.5},{transform:'translateX(0) rotate(-22deg)',offset:.85},{transform:'translateX(-120px)'}],4400);
   run(put(ART.trumpet,w-90,h*.62,84),[{transform:'translateX(120px) scaleX(-1) rotate(-18deg)'},{transform:'translateX(0) scaleX(-1) rotate(-22deg)',offset:.12},{transform:'translateX(-3px) scaleX(-1) rotate(-16deg)',offset:.5},{transform:'translateX(0) scaleX(-1) rotate(-22deg)',offset:.85},{transform:'translateX(120px) scaleX(-1)'}],4400);
   for(let k=0;k<40;k++)run(put(`<b class="glit" style="background:${k%3?'#f4b92f':'#fff'}"></b>`,rn(0,w),-14,8),[{transform:'translateY(0) rotate(0)'},{transform:`translateY(${h+30}px) rotate(${rn(300,900)}deg)`}],rn(1800,3400),{delay:rn(0,1500)})})}
@@ -790,11 +790,15 @@ function feast(k=holiday()){if(!k)return;egg(15);if(k==='gwiazdka'){seasonShow(3
 // liczniki kliknięć: kolejne kliknięcia muszą być szybkie
 const cl={};const many=(k,n,f)=>{const t=Date.now(),c=cl[k];cl[k]=c&&t-c.t<1300?{n:c.n+1,t}:{n:1,t};if(cl[k].n>=n){cl[k]=null;f()}};
 $('ttl').addEventListener('click',()=>{if(S)many('av',7,dance)});$('h3').addEventListener('click',()=>many('au',10,goldRain));
-live.addEventListener('click',e=>{const g=e.target.closest('.ship');if(g)pirate(g)});
+live.addEventListener('click',e=>{const g=e.target.closest('.ship');if(!g)return;const p=pickAt(e,false);if(p)tap(+p.dataset.i);else pirate(g)});
 function mapEgg(e,p){if(p){const i=+p.dataset.i,f={[ID['Wielka Brytania']]:nessie,[ID.Islandia]:volcano,[ID.Szwajcaria]:ufo}[i];if(f)many('k'+i,5,f);return}
   const b=svg.getBoundingClientRect(),x=V.x+(e.clientX-b.left-b.width/2)*u,y=V.y+(e.clientY-b.top-b.height/2)*u;
   if(Math.hypot(x-484,y-335)<62||Math.hypot(x-478,y-285)<48)return many('balt',5,monster);
-  const c=[...$('sky').querySelectorAll('b')].find(q=>{const r=q.getBoundingClientRect();return e.clientX>r.left&&e.clientX<r.right&&e.clientY>r.top&&e.clientY<r.bottom});if(c)storm(c)}
+  // tylko jedna, ciemniejsza chmura jest czarodziejska, i trzeba ją kliknąć 3 razy nad morzem
+  const c=$('sky').querySelector('.magic'),r=c.getBoundingClientRect();if(e.clientX>r.left&&e.clientX<r.right&&e.clientY>r.top&&e.clientY<r.bottom)many('chmura',3,()=>storm(c))}
+// Kraj ma zawsze pierwszeństwo. Małe kraje łapią też dotknięcie tuż obok swojej tarczy lub kropki
+function pickAt(e,near=true){const p=e.target.closest('[data-i]')||document.elementsFromPoint(e.clientX,e.clientY).map(q=>q.closest?.('[data-i]')).find(Boolean);if(p||!near)return p;
+  const b=svg.getBoundingClientRect(),x=V.x+(e.clientX-b.left-b.width/2)*u,y=V.y+(e.clientY-b.top-b.height/2)*u;let k=-1,m=22*u;R.forEach((r,i)=>{const d=Math.hypot(r.x-x,r.y-y);if(d<m){m=d;k=i}});return k<0?null:$('prov').children[k]}
 setInterval(()=>{const h=new Date().getHours();if(S&&!busy&&!$('dlg').open&&(h>=21||h<5)&&Math.random()<.12)ufo()},45000); // nocą UFO czasem przylatuje samo
 
 // ===== Gra online: jeden dokument games/<kod> we wspólnej bazie strony. Zapisuje tylko gracz, który ma ruch; seq rośnie z każdym zapisem.
@@ -911,7 +915,7 @@ addEventListener('pointermove',e=>{const p=pt.get(e.pointerId);if(!p)return;cons
     V.x-=(q[0]-p[0])/2*u;V.y-=(q[1]-p[1])/2*u;if(d0>5&&d1>5)zoomAt(d0/d1,(q[0]+o[0])/2,(q[1]+o[1])/2)}
   pt.set(e.pointerId,q)});
 for(const t of['pointerup','pointercancel'])addEventListener(t,e=>pt.delete(e.pointerId));
-svg.addEventListener('click',e=>{if(drag>9)return;const p=e.target.closest('[data-i]');mapEgg(e,p);if(p)tap(+p.dataset.i)});
+svg.addEventListener('click',e=>{if(drag>9)return;const p=pickAt(e);mapEgg(e,p);if(p)tap(+p.dataset.i)});
 svg.addEventListener('wheel',e=>{e.preventDefault();zoomAt(Math.exp(e.deltaY*.0016),e.clientX,e.clientY)},{passive:false});
 $('zi').onclick=()=>zoomAt(.62);$('zo').onclick=()=>zoomAt(1.6);$('zh').onclick=home;
 $('prov').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tap(+e.target.dataset.i)}});
